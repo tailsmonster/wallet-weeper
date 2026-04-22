@@ -1,0 +1,6 @@
+This is an app for me to track my finances in a way that makes sense to me. I am honestly quite bad at being able to keep track of my saving goals, and get really sad when I acrude a lot of money, just to lose it immediately.
+
+
+So, this app is a rough mvp dashboard where I can manually enter how much I make, my goals, and estimates to have something to come back to, via `npm run dev`
+
+- made with nextjs  + sqllite 
